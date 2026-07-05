@@ -1,0 +1,12 @@
+{
+  "name": "web-portfolio-builder-local",
+  "version": "1.0.0",
+  "description": "Local static server for Krish Nimavat Portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
